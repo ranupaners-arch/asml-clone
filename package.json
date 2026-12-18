@@ -4,8 +4,8 @@
   "type": "module",
   "scripts": {
     "build": "node generate.mjs",
-    "dev": "node generate.mjs && cd dist && python3 -m http.server 3000",
-    "start": "node generate.mjs && cd dist && python3 -m http.server 3000"
+    "dev": "node generate.mjs && node serve.mjs",
+    "start": "node generate.mjs && node serve.mjs"
   }
 }
 
